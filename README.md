@@ -72,6 +72,9 @@ not) are produced.
 - In flood events, product choice changes estimated exposed population
   substantially, and the direction of disagreement is **not stable between
   events** — so no fixed bias correction resolves it.
+  ![POD by region](pod_by_region.png)
+
+![POD heatmap at 99th percentile](pod_heatmap.png)
 
 ---
 
